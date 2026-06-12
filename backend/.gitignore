@@ -1,0 +1,9 @@
+# Bloquer les dossiers de dépendances (trop lourds)
+node_modules/
+
+# Bloquer les fichiers de configuration locale
+.env
+
+# CRITIQUE : Bloquer la clé privée d'administration Firebase (Sécurité)
+serviceAccountKey.json
+*.json
